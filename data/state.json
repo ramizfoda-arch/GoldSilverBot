@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "cursor": 1797612300000,
+  "pending": null,
+  "active": null,
+  "lastEntryDate": "2026-12-18",
+  "wins": 0,
+  "losses": 2,
+  "netR": -2,
+  "outbox": [],
+  "attempted": [],
+  "settings": {
+    "timezone": "UTC",
+    "spread": 0.021,
+    "backupHour": 8
+  }
+}

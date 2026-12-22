@@ -1,23 +1,12 @@
 {
   "version": 1,
-  "cursor": 1797931200000,
+  "cursor": 1797934200000,
   "pending": null,
-  "active": {
-    "id": "GS-1797927900000",
-    "signal": 1797927600000,
-    "t": 1797927900000,
-    "side": 1,
-    "entry": 41.232,
-    "sl": 41.122,
-    "tp": 41.562,
-    "risk": 0.10999999999999943,
-    "rule": "BACKUP BUY 24",
-    "alerted": false
-  },
+  "active": null,
   "lastEntryDate": "2026-12-22",
   "wins": 1,
-  "losses": 2,
-  "netR": 1,
+  "losses": 3,
+  "netR": 0,
   "outbox": [],
   "attempted": [],
   "settings": {

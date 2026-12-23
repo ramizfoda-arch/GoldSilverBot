@@ -1,9 +1,20 @@
 {
   "version": 1,
-  "cursor": 1798026600000,
+  "cursor": 1798029900000,
   "pending": null,
-  "active": null,
-  "lastEntryDate": "2026-12-22",
+  "active": {
+    "id": "GS-1798029000000",
+    "signal": 1798028700000,
+    "t": 1798029000000,
+    "side": -1,
+    "entry": 41.329,
+    "sl": 41.439,
+    "tp": 40.999,
+    "risk": 0.10999999999999943,
+    "rule": "BACKUP SELL 24",
+    "alerted": false
+  },
+  "lastEntryDate": "2026-12-23",
   "wins": 1,
   "losses": 3,
   "netR": 0,

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "cursor": 1798101300000,
+  "cursor": 1798104300000,
   "pending": null,
   "active": null,
-  "lastEntryDate": "2026-12-23",
+  "lastEntryDate": "2026-12-24",
   "wins": 1,
-  "losses": 4,
-  "netR": -1,
+  "losses": 5,
+  "netR": -2,
   "outbox": [],
   "attempted": [],
   "settings": {

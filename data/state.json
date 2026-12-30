@@ -1,9 +1,20 @@
 {
   "version": 1,
-  "cursor": 1798603500000,
+  "cursor": 1798606800000,
   "pending": null,
-  "active": null,
-  "lastEntryDate": "2026-12-29",
+  "active": {
+    "id": "GS-1798606200000",
+    "signal": 1798605900000,
+    "t": 1798606200000,
+    "side": 1,
+    "entry": 41.083,
+    "sl": 40.977,
+    "tp": 41.401,
+    "risk": 0.10600000000000165,
+    "rule": "PRIMARY BUY 96",
+    "alerted": false
+  },
+  "lastEntryDate": "2026-12-30",
   "wins": 1,
   "losses": 7,
   "netR": -4,

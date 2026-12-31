@@ -1,23 +1,12 @@
 {
   "version": 1,
-  "cursor": 1798723200000,
+  "cursor": 1798726500000,
   "pending": null,
-  "active": {
-    "id": "GS-1798702800000",
-    "signal": 1798702500000,
-    "t": 1798702800000,
-    "side": -1,
-    "entry": 42.221,
-    "sl": 42.385,
-    "tp": 41.72899999999999,
-    "risk": 0.16400000000000148,
-    "rule": "PRIMARY SELL 24",
-    "alerted": false
-  },
+  "active": null,
   "lastEntryDate": "2026-12-31",
   "wins": 2,
-  "losses": 7,
-  "netR": -1,
+  "losses": 8,
+  "netR": -2,
   "outbox": [],
   "attempted": [],
   "settings": {

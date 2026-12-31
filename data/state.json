@@ -1,7 +1,12 @@
 {
   "version": 1,
-  "cursor": 1798697700000,
-  "pending": null,
+  "cursor": 1798702500000,
+  "pending": {
+    "t": 1798702500000,
+    "side": -1,
+    "sl": 42.385,
+    "rule": "PRIMARY SELL 24"
+  },
   "active": null,
   "lastEntryDate": "2026-12-30",
   "wins": 2,
